@@ -1,20 +1,26 @@
 # JARVIS para Windows
 
-## Inicio rápido
+La interfaz gráfica incluye un núcleo animado, historial y botones de Pantallas, Ventanas y Ayuda.
 
-1. Descarga el [repositorio](https://github.com/GTAlex1/Jarvis) y extrae el ZIP.
-2. En Windows 10 u 11, abre `Abrir-Jarvis.cmd`. Necesitas Python 3.10 o posterior con Tcl/Tk.
-3. Escribe «Mueve la pestaña VSCode a la mitad izquierda de la pantalla 1» y pulsa Intro.
+## Descargar y abrir
 
-Si PowerShell no reconoce `py`, prueba `python --version`. Si muestra una versión compatible, puedes ejecutar `python jarvis_gui.py`. Si tampoco funciona, instala [Python para Windows](https://www.python.org/downloads/windows/) y abre de nuevo la terminal.
+1. Descarga [JARVIS para Windows de 64 bits](https://github.com/GTAlex1/Jarvis/actions/runs/45999092276/artifacts/15197661172) con tu sesión de GitHub iniciada.
+2. Extrae el ZIP y abre `JARVIS.exe`. El ejecutable incluye Python.
+3. Escribe `VSCode izquierda` y pulsa **Intro**.
 
-## Comandos
+Si el enlace ha caducado, consulta la última ejecución correcta de [Aplicación de Windows](https://github.com/GTAlex1/Jarvis/actions/workflows/windows.yml).
 
-- **Pantallas** muestra los monitores detectados.
-- **Ventanas** muestra los títulos de las ventanas visibles. Usa un título más específico si hay varias coincidencias.
-- **Ayuda** muestra ejemplos. Puedes pedir la mitad izquierda o derecha. Si omites el monitor, se usa el principal.
-- **Salir** cierra JARVIS.
+## Órdenes y atajos
 
-Para usar el micrófono, abre la consola con `python jarvis.py` y pulsa Intro con la línea vacía. El dictado depende del reconocimiento en español de Windows.
+| Orden | Resultado |
+| --- | --- |
+| `VSCode izquierda` o `vscode izquieda` | Coloca VS Code en la mitad izquierda. |
+| `Visual Studio Code pantalla completa` | Maximiza VS Code. |
+| `Chrome derecha monitor 2` | Coloca Chrome en la mitad derecha del monitor 2. |
+| `maximiza el Explorador en la pantalla 2` | Maximiza el Explorador en el monitor 2. |
 
-Consulta la [guía de desarrollo](https://github.com/GTAlex1/Jarvis/blob/main/Guia.md) para resolver problemas y añadir comandos.
+**Pantallas** muestra los identificadores. Si omites el monitor, se usa el principal. **Ventanas** lista los programas y títulos visibles. Si hay varias coincidencias, usa un título más específico.
+
+Para dictar, abre la consola con `python jarvis.py`, pulsa Intro con la línea vacía y confirma con `s`. El dictado requiere Python y un motor de reconocimiento de voz en español compatible con System.Speech.
+
+Consulta el [README](https://github.com/GTAlex1/Jarvis#readme) y la [guía de desarrollo](https://github.com/GTAlex1/Jarvis/blob/main/Guia.md).
