@@ -1,12 +1,20 @@
 # JARVIS para Windows
 
-La interfaz gráfica incluye un núcleo animado, historial y botones de Aplicaciones, Ventanas, Pantallas y Ayuda.
+JARVIS se queda en la bandeja del sistema y controla ventanas, aplicaciones y funciones de Windows con órdenes en español. Puedes escribirlas en el panel o activar el reconocimiento de voz local.
 
 ## Descargar y abrir
 
-1. Abre [Aplicación de Windows](https://github.com/GTAlex1/Jarvis/actions/workflows/windows.yml) con tu sesión iniciada y descarga **JARVIS-Windows-x64** desde **Artifacts** en la última ejecución correcta.
-2. Extrae el ZIP y abre `JARVIS.exe`. El ejecutable incluye Python.
-3. Escribe `VSCode izquierda` y pulsa **Intro**.
+1. Descarga `JARVIS.exe` desde [GitHub Releases](https://github.com/GTAlex1/Jarvis/releases/latest).
+2. Abre el ejecutable. La X oculta el panel y **Salir de JARVIS**, en la bandeja, cierra el programa por completo.
+3. Si quieres que arranque al iniciar sesión, marca **Iniciar con Windows** en la bandeja.
+
+## Activación por voz
+
+1. En **Ajustes de voz**, elige tu micrófono y activa **Escucha permanente**. Comprueba que **Micrófono** también esté marcado en la bandeja.
+2. Con el panel abierto u oculto, di «Jarvis, abre Spotify». También puedes decir «Jarvis», hacer una pausa y dar la orden dentro de los seis segundos siguientes.
+3. JARVIS ejecuta el comando, responde con una voz instalada en Windows y vuelve a esperar. Puedes cambiar la voz, el volumen y la sensibilidad de activación en los ajustes.
+
+El estado aparece en el panel y al pasar el ratón sobre el icono de la bandeja. Los modelos incluidos trabajan localmente. El audio se procesa en memoria y la entrada se descarta durante las respuestas de JARVIS. Puedes desactivar la escucha desde la bandeja y seguir usando el panel.
 
 ## Órdenes y atajos
 
@@ -22,6 +30,4 @@ La interfaz gráfica incluye un núcleo animado, historial y botones de Aplicaci
 
 **Pantallas** muestra los identificadores. Si omites el monitor, se usa el principal. **Ventanas** lista los programas y títulos visibles. Si hay varias coincidencias, usa un título más específico.
 
-Para dictar, abre la consola con `python jarvis.py`, pulsa Intro con la línea vacía y confirma con `s`. El dictado requiere Python y un motor de reconocimiento de voz en español compatible con System.Speech.
-
-Consulta el [README](https://github.com/GTAlex1/Jarvis#readme) y la [guía de desarrollo](https://github.com/GTAlex1/Jarvis/blob/main/Guia.md).
+La [guía de desarrollo](https://github.com/GTAlex1/Jarvis/blob/main/Guia.md) explica las pruebas automáticas y qué comprobar con tu micrófono. El [README](https://github.com/GTAlex1/Jarvis#readme) incluye la lista completa de comandos y cómo probar el código fuente.
