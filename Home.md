@@ -1,19 +1,20 @@
 # JARVIS para Windows
 
-La interfaz gráfica incluye un núcleo animado, historial y botones de Pantallas, Ventanas y Ayuda.
+La interfaz gráfica incluye un núcleo animado, historial y botones de Aplicaciones, Ventanas, Pantallas y Ayuda.
 
 ## Descargar y abrir
 
-1. Descarga [JARVIS para Windows de 64 bits](https://github.com/GTAlex1/Jarvis/actions/runs/45999092276/artifacts/15197661172) con tu sesión de GitHub iniciada.
+1. Abre [Aplicación de Windows](https://github.com/GTAlex1/Jarvis/actions/workflows/windows.yml) con tu sesión iniciada y descarga **JARVIS-Windows-x64** desde **Artifacts** en la última ejecución correcta.
 2. Extrae el ZIP y abre `JARVIS.exe`. El ejecutable incluye Python.
 3. Escribe `VSCode izquierda` y pulsa **Intro**.
-
-Si el enlace ha caducado, consulta la última ejecución correcta de [Aplicación de Windows](https://github.com/GTAlex1/Jarvis/actions/workflows/windows.yml).
 
 ## Órdenes y atajos
 
 | Orden | Resultado |
 | --- | --- |
+| `abre VSCode` | Solicita a Windows abrir Visual Studio Code desde el menú Inicio. |
+| `minimiza Chrome` | Minimiza las ventanas abiertas de Chrome. |
+| `aplicaciones` | Lista las aplicaciones que ofrece Windows en el menú Inicio. |
 | `VSCode izquierda` o `vscode izquieda` | Coloca VS Code en la mitad izquierda. |
 | `Visual Studio Code pantalla completa` | Maximiza VS Code. |
 | `Chrome derecha monitor 2` | Coloca Chrome en la mitad derecha del monitor 2. |
